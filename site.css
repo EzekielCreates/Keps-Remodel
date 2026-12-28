@@ -1,0 +1,61 @@
+.material-symbols-outlined,
+.material-symbols-rounded,
+.material-symbols-sharp,
+.material-icons {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+[hidden] {
+  display: none !important;
+}
+.menu-filter-btn.is-active {
+  background-color: #ff7940;
+  color: #431300;
+  border-color: #ff7940;
+}
+.text-ember-deep .material-symbols-outlined {
+  font-variation-settings: "FILL" 1;
+}
+.bg-grid-subtle {
+  background-image:
+    linear-gradient(to right, rgba(76, 71, 68, 0.14) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(76, 71, 68, 0.14) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+.bg-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(180, 171, 168, 0.18) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(180, 171, 168, 0.18) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.material-symbols-outlined,
+.material-symbols-rounded,
+.material-symbols-sharp,
+.material-icons {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+[hidden] {
+  display: none !important;
+}
+.bg-grid-subtle {
+  background-image:
+    linear-gradient(to right, rgba(76, 71, 68, 0.14) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(76, 71, 68, 0.14) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
