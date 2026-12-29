@@ -36,6 +36,44 @@
   background-size: 48px 48px;
 }
 
+nav a,
+button,
+a[class~="inline-flex"][class~="items-center"][class~="justify-center"] {
+  position: relative;
+  isolation: isolate;
+}
+
+nav a::before,
+button::before,
+a[class~="inline-flex"][class~="items-center"][class~="justify-center"]::before {
+  content: "";
+  position: absolute;
+  inset: -0.5rem;
+  z-index: -1;
+  border-radius: 6px;
+  background: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0.55),
+    rgba(255, 121, 64, 0.8),
+    rgba(244, 99, 31, 0.9)
+  );
+  filter: blur(16px);
+  opacity: 0;
+  transform: scale(0);
+  transform-origin: center;
+  transition:
+    opacity 400ms ease-in-out,
+    transform 400ms ease-in-out;
+  pointer-events: none;
+}
+
+nav a:hover::before,
+button:hover::before,
+a[class~="inline-flex"][class~="items-center"][class~="justify-center"]:hover::before {
+  opacity: 1;
+  transform: scale(1);
+}
+
 .material-symbols-outlined,
 .material-symbols-rounded,
 .material-symbols-sharp,
