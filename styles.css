@@ -62,8 +62,8 @@ a[class~="inline-flex"][class~="items-center"][class~="justify-center"]::before 
   transform: scale(0);
   transform-origin: center;
   transition:
-    opacity 400ms ease-in-out,
-    transform 400ms ease-in-out;
+    opacity 300ms ease-out,
+    transform 300ms ease-out;
   pointer-events: none;
 }
 
